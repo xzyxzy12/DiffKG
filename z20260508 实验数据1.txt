@@ -1,0 +1,696 @@
+
+root@autodl-container-44db45aec7-f5e3577a:~/autodl-tmp/recom/myDiffKG# python Main.py --data mykg --no_diffusion
+2026-05-08 14:46:57.164187: Start
+Begin to load knowledge graph triples ...
+Loading KG: 100%|##################################################################################################################| 2692/2692 [00:00<00:00, 494246.72it/s]
+kg shape:  (1347, 1347)
+number of edges in KG:  2692
+2026-05-08 14:47:01.166970: Load Data
+USER 110 ITEM 1347
+NUM OF INTERACTIONS 6008
+2026-05-08 14:47:01.207425: Model Prepared
+2026-05-08 14:47:01.207472: Model Initialized
+2026-05-08 14:47:01.277815: Epoch 0/25, Train: Loss = 0.6095, recLoss = 0.6094, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:01.288609: Test Epoch 0: HR@10=0.2500, HR@20=0.3571, HR@5=0.1429, MRR@10=0.0588, MRR@20=0.0656, MRR@5=0.0452, NDCG@10=0.0603, NDCG@20=0.0778, NDCG@5=0.0415, Recall@10=0.1148, Recall@20=0.1673, Recall@5=0.0715, NDCG=0.0778, Recall=0.1673
+
+2026-05-08 14:47:01.350907: Epoch 1/25, Train: Loss = 0.4058, recLoss = 0.4058, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:01.361453: Test Epoch 1: HR@10=0.2619, HR@20=0.3571, HR@5=0.1905, MRR@10=0.0794, MRR@20=0.0859, MRR@5=0.0706, NDCG@10=0.0748, NDCG@20=0.0926, NDCG@5=0.0644, Recall@10=0.1237, Recall@20=0.1802, Recall@5=0.0977, NDCG=0.0926, Recall=0.1802
+
+2026-05-08 14:47:01.425648: Epoch 2/25, Train: Loss = 0.2790, recLoss = 0.2790, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:01.436379: Test Epoch 2: HR@10=0.2619, HR@20=0.3810, HR@5=0.1667, MRR@10=0.1006, MRR@20=0.1092, MRR@5=0.0867, NDCG@10=0.0854, NDCG@20=0.1058, NDCG@5=0.0668, Recall@10=0.1352, Recall@20=0.1966, Recall@5=0.0877, NDCG=0.1058, Recall=0.1966
+
+2026-05-08 14:47:01.499742: Epoch 3/25, Train: Loss = 0.2237, recLoss = 0.2237, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:01.510520: Test Epoch 3: HR@10=0.2738, HR@20=0.4405, HR@5=0.1905, MRR@10=0.1111, MRR@20=0.1216, MRR@5=0.1004, NDCG@10=0.0935, NDCG@20=0.1183, NDCG@5=0.0800, Recall@10=0.1411, Recall@20=0.2152, Recall@5=0.1075, NDCG=0.1183, Recall=0.2152
+
+2026-05-08 14:47:01.573752: Epoch 4/25, Train: Loss = 0.1894, recLoss = 0.1893, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:01.584477: Test Epoch 4: HR@10=0.2619, HR@20=0.4524, HR@5=0.1905, MRR@10=0.1133, MRR@20=0.1257, MRR@5=0.1034, NDCG@10=0.0924, NDCG@20=0.1231, NDCG@5=0.0800, Recall@10=0.1338, Recall@20=0.2287, Recall@5=0.1071, NDCG=0.1231, Recall=0.2287
+
+2026-05-08 14:47:01.646735: Epoch 5/25, Train: Loss = 0.1739, recLoss = 0.1739, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:01.657389: Test Epoch 5: HR@10=0.2738, HR@20=0.4048, HR@5=0.1667, MRR@10=0.1089, MRR@20=0.1174, MRR@5=0.0950, NDCG@10=0.0877, NDCG@20=0.1140, NDCG@5=0.0703, Recall@10=0.1309, Recall@20=0.2101, Recall@5=0.0893, NDCG=0.1140, Recall=0.2101
+
+2026-05-08 14:47:01.719978: Epoch 6/25, Train: Loss = 0.1591, recLoss = 0.1591, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:01.730613: Test Epoch 6: HR@10=0.2619, HR@20=0.4167, HR@5=0.1667, MRR@10=0.1065, MRR@20=0.1172, MRR@5=0.0948, NDCG@10=0.0855, NDCG@20=0.1170, NDCG@5=0.0705, Recall@10=0.1268, Recall@20=0.2254, Recall@5=0.0923, NDCG=0.1170, Recall=0.2254
+
+2026-05-08 14:47:01.794821: Epoch 7/25, Train: Loss = 0.1523, recLoss = 0.1522, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:01.805637: Test Epoch 7: HR@10=0.2619, HR@20=0.4524, HR@5=0.1548, MRR@10=0.1151, MRR@20=0.1281, MRR@5=0.1020, NDCG@10=0.0926, NDCG@20=0.1245, NDCG@5=0.0703, Recall@10=0.1416, Recall@20=0.2365, Recall@5=0.0804, NDCG=0.1245, Recall=0.2365
+
+2026-05-08 14:47:01.885631: Epoch 8/25, Train: Loss = 0.1559, recLoss = 0.1558, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:01.896689: Test Epoch 8: HR@10=0.2500, HR@20=0.4524, HR@5=0.1548, MRR@10=0.1144, MRR@20=0.1285, MRR@5=0.1026, NDCG@10=0.0915, NDCG@20=0.1241, NDCG@5=0.0702, Recall@10=0.1397, Recall@20=0.2361, Recall@5=0.0804, NDCG=0.1241, Recall=0.2361
+
+2026-05-08 14:47:01.961442: Epoch 9/25, Train: Loss = 0.1396, recLoss = 0.1395, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:01.972677: Test Epoch 9: HR@10=0.2619, HR@20=0.4643, HR@5=0.1786, MRR@10=0.1160, MRR@20=0.1298, MRR@5=0.1067, NDCG@10=0.0921, NDCG@20=0.1230, NDCG@5=0.0734, Recall@10=0.1411, Recall@20=0.2308, Recall@5=0.0886, NDCG=0.1230, Recall=0.2308
+
+2026-05-08 14:47:02.037439: Epoch 10/25, Train: Loss = 0.1303, recLoss = 0.1302, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:02.048536: Test Epoch 10: HR@10=0.2500, HR@20=0.4881, HR@5=0.1667, MRR@10=0.1153, MRR@20=0.1319, MRR@5=0.1050, NDCG@10=0.0896, NDCG@20=0.1258, NDCG@5=0.0722, Recall@10=0.1311, Recall@20=0.2392, Recall@5=0.0883, NDCG=0.1258, Recall=0.2392
+
+2026-05-08 14:47:02.116873: Epoch 11/25, Train: Loss = 0.1194, recLoss = 0.1193, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:02.128444: Test Epoch 11: HR@10=0.2619, HR@20=0.4762, HR@5=0.1786, MRR@10=0.1148, MRR@20=0.1295, MRR@5=0.1050, NDCG@10=0.0912, NDCG@20=0.1247, NDCG@5=0.0739, Recall@10=0.1363, Recall@20=0.2353, Recall@5=0.0913, NDCG=0.1247, Recall=0.2353
+
+2026-05-08 14:47:02.191721: Epoch 12/25, Train: Loss = 0.1140, recLoss = 0.1140, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:02.213282: Test Epoch 12: HR@10=0.2738, HR@20=0.4643, HR@5=0.1667, MRR@10=0.1164, MRR@20=0.1293, MRR@5=0.1036, NDCG@10=0.0921, NDCG@20=0.1244, NDCG@5=0.0727, Recall@10=0.1367, Recall@20=0.2350, Recall@5=0.0883, NDCG=0.1244, Recall=0.2350
+
+2026-05-08 14:47:02.289322: Epoch 13/25, Train: Loss = 0.1143, recLoss = 0.1142, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:02.300746: Test Epoch 13: HR@10=0.2619, HR@20=0.4643, HR@5=0.1786, MRR@10=0.1175, MRR@20=0.1321, MRR@5=0.1075, NDCG@10=0.0932, NDCG@20=0.1280, NDCG@5=0.0751, Recall@10=0.1393, Recall@20=0.2440, Recall@5=0.0913, NDCG=0.1280, Recall=0.2440
+
+2026-05-08 14:47:02.366552: Epoch 14/25, Train: Loss = 0.1101, recLoss = 0.1100, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:02.385695: Test Epoch 14: HR@10=0.2976, HR@20=0.4881, HR@5=0.1667, MRR@10=0.1182, MRR@20=0.1305, MRR@5=0.1016, NDCG@10=0.0946, NDCG@20=0.1325, NDCG@5=0.0700, Recall@10=0.1467, Recall@20=0.2690, Recall@5=0.0853, NDCG=0.1325, Recall=0.2690
+
+2026-05-08 14:47:02.463150: Epoch 15/25, Train: Loss = 0.1019, recLoss = 0.1018, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:02.474208: Test Epoch 15: HR@10=0.3095, HR@20=0.4643, HR@5=0.1786, MRR@10=0.1207, MRR@20=0.1310, MRR@5=0.1050, NDCG@10=0.0978, NDCG@20=0.1279, NDCG@5=0.0717, Recall@10=0.1537, Recall@20=0.2468, Recall@5=0.0873, NDCG=0.1279, Recall=0.2468
+
+2026-05-08 14:47:02.540163: Epoch 16/25, Train: Loss = 0.0981, recLoss = 0.0980, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:02.551129: Test Epoch 16: HR@10=0.3333, HR@20=0.4524, HR@5=0.1905, MRR@10=0.1216, MRR@20=0.1291, MRR@5=0.1044, NDCG@10=0.0995, NDCG@20=0.1270, NDCG@5=0.0724, Recall@10=0.1570, Recall@20=0.2442, Recall@5=0.0903, NDCG=0.1270, Recall=0.2442
+
+2026-05-08 14:47:02.623966: Epoch 17/25, Train: Loss = 0.0999, recLoss = 0.0999, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:02.635300: Test Epoch 17: HR@10=0.3214, HR@20=0.4524, HR@5=0.1786, MRR@10=0.1180, MRR@20=0.1265, MRR@5=0.0994, NDCG@10=0.0964, NDCG@20=0.1250, NDCG@5=0.0685, Recall@10=0.1540, Recall@20=0.2442, Recall@5=0.0863, NDCG=0.1250, Recall=0.2442
+
+2026-05-08 14:47:02.704112: Epoch 18/25, Train: Loss = 0.0921, recLoss = 0.0921, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:02.717562: Test Epoch 18: HR@10=0.3452, HR@20=0.4524, HR@5=0.1786, MRR@10=0.1203, MRR@20=0.1268, MRR@5=0.0994, NDCG@10=0.1009, NDCG@20=0.1251, NDCG@5=0.0685, Recall@10=0.1624, Recall@20=0.2442, Recall@5=0.0863, NDCG=0.1251, Recall=0.2442
+
+2026-05-08 14:47:02.790822: Epoch 19/25, Train: Loss = 0.0881, recLoss = 0.0881, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:02.803376: Test Epoch 19: HR@10=0.3333, HR@20=0.4405, HR@5=0.1667, MRR@10=0.1181, MRR@20=0.1251, MRR@5=0.0964, NDCG@10=0.1003, NDCG@20=0.1243, NDCG@5=0.0665, Recall@10=0.1624, Recall@20=0.2410, Recall@5=0.0833, NDCG=0.1243, Recall=0.2410
+
+2026-05-08 14:47:02.896574: Epoch 20/25, Train: Loss = 0.0883, recLoss = 0.0883, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:02.911666: Test Epoch 20: HR@10=0.3214, HR@20=0.4167, HR@5=0.1667, MRR@10=0.1170, MRR@20=0.1237, MRR@5=0.0964, NDCG@10=0.0989, NDCG@20=0.1187, NDCG@5=0.0659, Recall@10=0.1594, Recall@20=0.2211, Recall@5=0.0809, NDCG=0.1187, Recall=0.2211
+
+2026-05-08 14:47:03.017440: Epoch 21/25, Train: Loss = 0.0896, recLoss = 0.0895, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:03.033449: Test Epoch 21: HR@10=0.3214, HR@20=0.4286, HR@5=0.1905, MRR@10=0.1238, MRR@20=0.1310, MRR@5=0.1067, NDCG@10=0.1031, NDCG@20=0.1266, NDCG@5=0.0735, Recall@10=0.1594, Recall@20=0.2360, Recall@5=0.0859, NDCG=0.1266, Recall=0.2360
+
+2026-05-08 14:47:03.133092: Epoch 22/25, Train: Loss = 0.0797, recLoss = 0.0797, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:03.146417: Test Epoch 22: HR@10=0.3214, HR@20=0.4286, HR@5=0.1905, MRR@10=0.1241, MRR@20=0.1314, MRR@5=0.1073, NDCG@10=0.1008, NDCG@20=0.1255, NDCG@5=0.0734, Recall@10=0.1554, Recall@20=0.2356, Recall@5=0.0874, NDCG=0.1255, Recall=0.2356
+
+2026-05-08 14:47:03.244291: Epoch 23/25, Train: Loss = 0.0782, recLoss = 0.0781, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:03.260926: Test Epoch 23: HR@10=0.2976, HR@20=0.4286, HR@5=0.1905, MRR@10=0.1210, MRR@20=0.1304, MRR@5=0.1067, NDCG@10=0.0925, NDCG@20=0.1261, NDCG@5=0.0726, Recall@10=0.1316, Recall@20=0.2445, Recall@5=0.0859, NDCG=0.1261, Recall=0.2445
+
+2026-05-08 14:47:03.362711: Epoch 24/25, Train: Loss = 0.0783, recLoss = 0.0783, clLoss = 0.0000, diLoss = 0.0000, UKGCLoss = 0.0000  
+2026-05-08 14:47:03.380990: Test Epoch 24: HR@10=0.3214, HR@20=0.4286, HR@5=0.2024, MRR@10=0.1274, MRR@20=0.1346, MRR@5=0.1123, NDCG@10=0.0991, NDCG@20=0.1277, NDCG@5=0.0766, Recall@10=0.1495, Recall@20=0.2466, Recall@5=0.0866, NDCG=0.1277, Recall=0.2466
+
+======================================================================
+Best epoch : 14 , Recall@20 : 0.2690 , NDCG@20 : 0.1325
+======================================================================
+root@autodl-container-44db45aec7-f5e3577a:~/autodl-tmp/recom/myDiffKG# python Main.py --data mykg --no_kg
+2026-05-08 14:47:13.366420: Start
+Begin to load knowledge graph triples ...
+Loading KG: 100%|##################################################################################################################| 2692/2692 [00:00<00:00, 493188.89it/s]
+kg shape:  (1347, 1347)
+number of edges in KG:  2692
+2026-05-08 14:47:17.385509: Load Data
+USER 110 ITEM 1347
+NUM OF INTERACTIONS 6008
+2026-05-08 14:47:17.426377: Model Prepared
+2026-05-08 14:47:17.426422: Model Initialized
+2026-05-08 14:47:17.471510: Diffusion Step 1/1
+2026-05-08 14:47:17.471522: Start to re-build kg
+2026-05-08 14:47:17.592533: KG built!
+2026-05-08 14:47:17.653032: Epoch 0/25, Train: Loss = 0.7888, recLoss = 0.7717, clLoss = 0.0170, diLoss = 0.0142, UKGCLoss = 0.0004  
+2026-05-08 14:47:17.663255: Test Epoch 0: HR@10=0.0357, HR@20=0.0595, HR@5=0.0000, MRR@10=0.0045, MRR@20=0.0059, MRR@5=0.0000, NDCG@10=0.0059, NDCG@20=0.0074, NDCG@5=0.0000, Recall@10=0.0139, Recall@20=0.0172, Recall@5=0.0000, NDCG=0.0074, Recall=0.0172
+
+2026-05-08 14:47:17.700540: Diffusion Step 1/1
+2026-05-08 14:47:17.700551: Start to re-build kg
+2026-05-08 14:47:17.819949: KG built!
+2026-05-08 14:47:17.879145: Epoch 1/25, Train: Loss = 0.7659, recLoss = 0.7479, clLoss = 0.0179, diLoss = 0.0096, UKGCLoss = 0.0003  
+2026-05-08 14:47:17.889386: Test Epoch 1: HR@10=0.0595, HR@20=0.1667, HR@5=0.0119, MRR@10=0.0103, MRR@20=0.0169, MRR@5=0.0040, NDCG@10=0.0104, NDCG@20=0.0237, NDCG@5=0.0036, Recall@10=0.0202, Recall@20=0.0580, Recall@5=0.0060, NDCG=0.0237, Recall=0.0580
+
+2026-05-08 14:47:17.925888: Diffusion Step 1/1
+2026-05-08 14:47:17.925921: Start to re-build kg
+2026-05-08 14:47:18.047956: KG built!
+2026-05-08 14:47:18.107568: Epoch 2/25, Train: Loss = 0.7364, recLoss = 0.7151, clLoss = 0.0213, diLoss = 0.0104, UKGCLoss = 0.0002  
+2026-05-08 14:47:18.117798: Test Epoch 2: HR@10=0.1071, HR@20=0.2024, HR@5=0.0476, MRR@10=0.0205, MRR@20=0.0271, MRR@5=0.0137, NDCG@10=0.0192, NDCG@20=0.0333, NDCG@5=0.0114, Recall@10=0.0355, Recall@20=0.0708, Recall@5=0.0183, NDCG=0.0333, Recall=0.0708
+
+2026-05-08 14:47:18.154314: Diffusion Step 1/1
+2026-05-08 14:47:18.154345: Start to re-build kg
+2026-05-08 14:47:18.274435: KG built!
+2026-05-08 14:47:18.352807: Epoch 3/25, Train: Loss = 0.7044, recLoss = 0.6756, clLoss = 0.0287, diLoss = 0.0093, UKGCLoss = 0.0002  
+2026-05-08 14:47:18.363042: Test Epoch 3: HR@10=0.1429, HR@20=0.2500, HR@5=0.0595, MRR@10=0.0311, MRR@20=0.0387, MRR@5=0.0212, NDCG@10=0.0272, NDCG@20=0.0461, NDCG@5=0.0154, Recall@10=0.0472, Recall@20=0.1021, Recall@5=0.0222, NDCG=0.0461, Recall=0.1021
+
+2026-05-08 14:47:18.399618: Diffusion Step 1/1
+2026-05-08 14:47:18.399656: Start to re-build kg
+2026-05-08 14:47:18.518867: KG built!
+2026-05-08 14:47:18.578143: Epoch 4/25, Train: Loss = 0.6713, recLoss = 0.6304, clLoss = 0.0408, diLoss = 0.0078, UKGCLoss = 0.0002  
+2026-05-08 14:47:18.588454: Test Epoch 4: HR@10=0.1548, HR@20=0.2619, HR@5=0.0714, MRR@10=0.0364, MRR@20=0.0439, MRR@5=0.0258, NDCG@10=0.0330, NDCG@20=0.0504, NDCG@5=0.0190, Recall@10=0.0585, Recall@20=0.1050, Recall@5=0.0282, NDCG=0.0504, Recall=0.1050
+
+2026-05-08 14:47:18.625452: Diffusion Step 1/1
+2026-05-08 14:47:18.625481: Start to re-build kg
+2026-05-08 14:47:18.745622: KG built!
+2026-05-08 14:47:18.804686: Epoch 5/25, Train: Loss = 0.6399, recLoss = 0.5847, clLoss = 0.0552, diLoss = 0.0081, UKGCLoss = 0.0002  
+2026-05-08 14:47:18.814923: Test Epoch 5: HR@10=0.1310, HR@20=0.2738, HR@5=0.0833, MRR@10=0.0343, MRR@20=0.0447, MRR@5=0.0272, NDCG@10=0.0331, NDCG@20=0.0546, NDCG@5=0.0242, Recall@10=0.0549, Recall@20=0.1155, Recall@5=0.0401, NDCG=0.0546, Recall=0.1155
+
+2026-05-08 14:47:18.851909: Diffusion Step 1/1
+2026-05-08 14:47:18.851939: Start to re-build kg
+2026-05-08 14:47:18.971511: KG built!
+2026-05-08 14:47:19.031173: Epoch 6/25, Train: Loss = 0.6082, recLoss = 0.5402, clLoss = 0.0679, diLoss = 0.0071, UKGCLoss = 0.0001  
+2026-05-08 14:47:19.041396: Test Epoch 6: HR@10=0.1190, HR@20=0.2738, HR@5=0.1190, MRR@10=0.0353, MRR@20=0.0467, MRR@5=0.0353, NDCG@10=0.0335, NDCG@20=0.0569, NDCG@5=0.0301, Recall@10=0.0529, Recall@20=0.1194, Recall@5=0.0459, NDCG=0.0569, Recall=0.1194
+
+2026-05-08 14:47:19.078166: Diffusion Step 1/1
+2026-05-08 14:47:19.078195: Start to re-build kg
+2026-05-08 14:47:19.198503: KG built!
+2026-05-08 14:47:19.257794: Epoch 7/25, Train: Loss = 0.5787, recLoss = 0.5017, clLoss = 0.0770, diLoss = 0.0068, UKGCLoss = 0.0001  
+2026-05-08 14:47:19.268019: Test Epoch 7: HR@10=0.1667, HR@20=0.2619, HR@5=0.1071, MRR@10=0.0438, MRR@20=0.0505, MRR@5=0.0365, NDCG@10=0.0441, NDCG@20=0.0578, NDCG@5=0.0297, Recall@10=0.0797, Recall@20=0.1155, Recall@5=0.0455, NDCG=0.0578, Recall=0.1155
+
+2026-05-08 14:47:19.304591: Diffusion Step 1/1
+2026-05-08 14:47:19.304622: Start to re-build kg
+2026-05-08 14:47:19.425441: KG built!
+2026-05-08 14:47:19.484084: Epoch 8/25, Train: Loss = 0.5481, recLoss = 0.4658, clLoss = 0.0822, diLoss = 0.0063, UKGCLoss = 0.0001  
+2026-05-08 14:47:19.494340: Test Epoch 8: HR@10=0.1667, HR@20=0.2619, HR@5=0.1071, MRR@10=0.0425, MRR@20=0.0489, MRR@5=0.0349, NDCG@10=0.0434, NDCG@20=0.0554, NDCG@5=0.0286, Recall@10=0.0797, Recall@20=0.1119, Recall@5=0.0455, NDCG=0.0554, Recall=0.1119
+
+2026-05-08 14:47:19.531109: Diffusion Step 1/1
+2026-05-08 14:47:19.531143: Start to re-build kg
+2026-05-08 14:47:19.652768: KG built!
+2026-05-08 14:47:19.711643: Epoch 9/25, Train: Loss = 0.5150, recLoss = 0.4302, clLoss = 0.0848, diLoss = 0.0064, UKGCLoss = 0.0001  
+2026-05-08 14:47:19.721824: Test Epoch 9: HR@10=0.1667, HR@20=0.2500, HR@5=0.0833, MRR@10=0.0504, MRR@20=0.0561, MRR@5=0.0381, NDCG@10=0.0478, NDCG@20=0.0596, NDCG@5=0.0282, Recall@10=0.0797, Recall@20=0.1112, Recall@5=0.0381, NDCG=0.0596, Recall=0.1112
+
+2026-05-08 14:47:19.758560: Diffusion Step 1/1
+2026-05-08 14:47:19.758591: Start to re-build kg
+2026-05-08 14:47:19.880472: KG built!
+2026-05-08 14:47:19.940272: Epoch 10/25, Train: Loss = 0.4851, recLoss = 0.3990, clLoss = 0.0860, diLoss = 0.0062, UKGCLoss = 0.0001  
+2026-05-08 14:47:19.950670: Test Epoch 10: HR@10=0.1667, HR@20=0.2500, HR@5=0.0714, MRR@10=0.0505, MRR@20=0.0563, MRR@5=0.0357, NDCG@10=0.0488, NDCG@20=0.0599, NDCG@5=0.0284, Recall@10=0.0812, Recall@20=0.1108, Recall@5=0.0381, NDCG=0.0599, Recall=0.1108
+
+2026-05-08 14:47:19.987512: Diffusion Step 1/1
+2026-05-08 14:47:19.987543: Start to re-build kg
+2026-05-08 14:47:20.110009: KG built!
+2026-05-08 14:47:20.168976: Epoch 11/25, Train: Loss = 0.4575, recLoss = 0.3707, clLoss = 0.0868, diLoss = 0.0059, UKGCLoss = 0.0001  
+2026-05-08 14:47:20.179272: Test Epoch 11: HR@10=0.1667, HR@20=0.2619, HR@5=0.0833, MRR@10=0.0523, MRR@20=0.0589, MRR@5=0.0401, NDCG@10=0.0485, NDCG@20=0.0617, NDCG@5=0.0306, Recall@10=0.0808, Recall@20=0.1164, Recall@5=0.0384, NDCG=0.0617, Recall=0.1164
+
+2026-05-08 14:47:20.216154: Diffusion Step 1/1
+2026-05-08 14:47:20.216186: Start to re-build kg
+2026-05-08 14:47:20.341035: KG built!
+2026-05-08 14:47:20.417707: Epoch 12/25, Train: Loss = 0.4303, recLoss = 0.3432, clLoss = 0.0870, diLoss = 0.0060, UKGCLoss = 0.0001  
+2026-05-08 14:47:20.427873: Test Epoch 12: HR@10=0.1786, HR@20=0.2738, HR@5=0.0952, MRR@10=0.0532, MRR@20=0.0597, MRR@5=0.0421, NDCG@10=0.0506, NDCG@20=0.0636, NDCG@5=0.0322, Recall@10=0.0868, Recall@20=0.1224, Recall@5=0.0414, NDCG=0.0636, Recall=0.1224
+
+2026-05-08 14:47:20.464878: Diffusion Step 1/1
+2026-05-08 14:47:20.464911: Start to re-build kg
+2026-05-08 14:47:20.592555: KG built!
+2026-05-08 14:47:20.651593: Epoch 13/25, Train: Loss = 0.4058, recLoss = 0.3187, clLoss = 0.0870, diLoss = 0.0052, UKGCLoss = 0.0001  
+2026-05-08 14:47:20.661699: Test Epoch 13: HR@10=0.1667, HR@20=0.2738, HR@5=0.0952, MRR@10=0.0556, MRR@20=0.0630, MRR@5=0.0460, NDCG@10=0.0501, NDCG@20=0.0656, NDCG@5=0.0334, Recall@10=0.0812, Recall@20=0.1258, Recall@5=0.0414, NDCG=0.0656, Recall=0.1258
+
+2026-05-08 14:47:20.698716: Diffusion Step 1/1
+2026-05-08 14:47:20.698747: Start to re-build kg
+2026-05-08 14:47:20.829879: KG built!
+2026-05-08 14:47:20.889751: Epoch 14/25, Train: Loss = 0.3828, recLoss = 0.2963, clLoss = 0.0864, diLoss = 0.0057, UKGCLoss = 0.0001  
+2026-05-08 14:47:20.899951: Test Epoch 14: HR@10=0.1548, HR@20=0.2738, HR@5=0.0952, MRR@10=0.0643, MRR@20=0.0727, MRR@5=0.0560, NDCG@10=0.0528, NDCG@20=0.0705, NDCG@5=0.0384, Recall@10=0.0769, Recall@20=0.1258, Recall@5=0.0414, NDCG=0.0705, Recall=0.1258
+
+2026-05-08 14:47:20.936695: Diffusion Step 1/1
+2026-05-08 14:47:20.936725: Start to re-build kg
+2026-05-08 14:47:21.070706: KG built!
+2026-05-08 14:47:21.130322: Epoch 15/25, Train: Loss = 0.3582, recLoss = 0.2726, clLoss = 0.0856, diLoss = 0.0053, UKGCLoss = 0.0001  
+2026-05-08 14:47:21.140482: Test Epoch 15: HR@10=0.1548, HR@20=0.2738, HR@5=0.1310, MRR@10=0.0672, MRR@20=0.0758, MRR@5=0.0647, NDCG@10=0.0547, NDCG@20=0.0741, NDCG@5=0.0497, Recall@10=0.0769, Recall@20=0.1307, Recall@5=0.0652, NDCG=0.0741, Recall=0.1307
+
+2026-05-08 14:47:21.177266: Diffusion Step 1/1
+2026-05-08 14:47:21.177298: Start to re-build kg
+2026-05-08 14:47:21.313851: KG built!
+2026-05-08 14:47:21.373097: Epoch 16/25, Train: Loss = 0.3383, recLoss = 0.2538, clLoss = 0.0844, diLoss = 0.0048, UKGCLoss = 0.0001  
+2026-05-08 14:47:21.383256: Test Epoch 16: HR@10=0.1548, HR@20=0.2738, HR@5=0.1190, MRR@10=0.0645, MRR@20=0.0734, MRR@5=0.0603, NDCG@10=0.0538, NDCG@20=0.0733, NDCG@5=0.0463, Recall@10=0.0769, Recall@20=0.1307, Recall@5=0.0593, NDCG=0.0733, Recall=0.1307
+
+2026-05-08 14:47:21.420233: Diffusion Step 1/1
+2026-05-08 14:47:21.420267: Start to re-build kg
+2026-05-08 14:47:21.558926: KG built!
+2026-05-08 14:47:21.618456: Epoch 17/25, Train: Loss = 0.3236, recLoss = 0.2406, clLoss = 0.0829, diLoss = 0.0053, UKGCLoss = 0.0001  
+2026-05-08 14:47:21.628603: Test Epoch 17: HR@10=0.1905, HR@20=0.2738, HR@5=0.1190, MRR@10=0.0684, MRR@20=0.0743, MRR@5=0.0603, NDCG@10=0.0586, NDCG@20=0.0739, NDCG@5=0.0463, Recall@10=0.0878, Recall@20=0.1307, Recall@5=0.0593, NDCG=0.0739, Recall=0.1307
+
+2026-05-08 14:47:21.665215: Diffusion Step 1/1
+2026-05-08 14:47:21.665248: Start to re-build kg
+2026-05-08 14:47:21.806419: KG built!
+2026-05-08 14:47:21.865378: Epoch 18/25, Train: Loss = 0.3030, recLoss = 0.2216, clLoss = 0.0814, diLoss = 0.0048, UKGCLoss = 0.0001  
+2026-05-08 14:47:21.875521: Test Epoch 18: HR@10=0.1786, HR@20=0.2857, HR@5=0.1190, MRR@10=0.0677, MRR@20=0.0755, MRR@5=0.0609, NDCG@10=0.0574, NDCG@20=0.0751, NDCG@5=0.0469, Recall@10=0.0838, Recall@20=0.1322, Recall@5=0.0593, NDCG=0.0751, Recall=0.1322
+
+2026-05-08 14:47:21.912226: Diffusion Step 1/1
+2026-05-08 14:47:21.912258: Start to re-build kg
+2026-05-08 14:47:22.054922: KG built!
+2026-05-08 14:47:22.114547: Epoch 19/25, Train: Loss = 0.2866, recLoss = 0.2067, clLoss = 0.0798, diLoss = 0.0047, UKGCLoss = 0.0001  
+2026-05-08 14:47:22.124710: Test Epoch 19: HR@10=0.1786, HR@20=0.2738, HR@5=0.1190, MRR@10=0.0660, MRR@20=0.0732, MRR@5=0.0589, NDCG@10=0.0577, NDCG@20=0.0748, NDCG@5=0.0462, Recall@10=0.0842, Recall@20=0.1314, Recall@5=0.0593, NDCG=0.0748, Recall=0.1314
+
+2026-05-08 14:47:22.161449: Diffusion Step 1/1
+2026-05-08 14:47:22.161481: Start to re-build kg
+2026-05-08 14:47:22.307206: KG built!
+2026-05-08 14:47:22.385799: Epoch 20/25, Train: Loss = 0.2732, recLoss = 0.1948, clLoss = 0.0783, diLoss = 0.0044, UKGCLoss = 0.0002  
+2026-05-08 14:47:22.395926: Test Epoch 20: HR@10=0.1786, HR@20=0.2976, HR@5=0.1190, MRR@10=0.0650, MRR@20=0.0733, MRR@5=0.0579, NDCG@10=0.0572, NDCG@20=0.0798, NDCG@5=0.0457, Recall@10=0.0842, Recall@20=0.1552, Recall@5=0.0593, NDCG=0.0798, Recall=0.1552
+
+2026-05-08 14:47:22.432546: Diffusion Step 1/1
+2026-05-08 14:47:22.432578: Start to re-build kg
+2026-05-08 14:47:22.580697: KG built!
+2026-05-08 14:47:22.639567: Epoch 21/25, Train: Loss = 0.2604, recLoss = 0.1837, clLoss = 0.0765, diLoss = 0.0050, UKGCLoss = 0.0002  
+2026-05-08 14:47:22.649625: Test Epoch 21: HR@10=0.1667, HR@20=0.2976, HR@5=0.1190, MRR@10=0.0636, MRR@20=0.0732, MRR@5=0.0575, NDCG@10=0.0555, NDCG@20=0.0792, NDCG@5=0.0454, Recall@10=0.0812, Recall@20=0.1549, Recall@5=0.0593, NDCG=0.0792, Recall=0.1549
+
+2026-05-08 14:47:22.686295: Diffusion Step 1/1
+2026-05-08 14:47:22.686328: Start to re-build kg
+2026-05-08 14:47:22.835077: KG built!
+2026-05-08 14:47:22.894614: Epoch 22/25, Train: Loss = 0.2434, recLoss = 0.1685, clLoss = 0.0748, diLoss = 0.0052, UKGCLoss = 0.0001  
+2026-05-08 14:47:22.904865: Test Epoch 22: HR@10=0.1905, HR@20=0.2976, HR@5=0.1190, MRR@10=0.0696, MRR@20=0.0770, MRR@5=0.0609, NDCG@10=0.0624, NDCG@20=0.0811, NDCG@5=0.0468, Recall@10=0.0961, Recall@20=0.1552, Recall@5=0.0593, NDCG=0.0811, Recall=0.1552
+
+2026-05-08 14:47:22.941717: Diffusion Step 1/1
+2026-05-08 14:47:22.941749: Start to re-build kg
+2026-05-08 14:47:23.090625: KG built!
+2026-05-08 14:47:23.149920: Epoch 23/25, Train: Loss = 0.2330, recLoss = 0.1598, clLoss = 0.0731, diLoss = 0.0045, UKGCLoss = 0.0001  
+2026-05-08 14:47:23.160123: Test Epoch 23: HR@10=0.1786, HR@20=0.2976, HR@5=0.1190, MRR@10=0.0675, MRR@20=0.0759, MRR@5=0.0603, NDCG@10=0.0599, NDCG@20=0.0798, NDCG@5=0.0465, Recall@10=0.0901, Recall@20=0.1545, Recall@5=0.0593, NDCG=0.0798, Recall=0.1545
+
+2026-05-08 14:47:23.196705: Diffusion Step 1/1
+2026-05-08 14:47:23.196739: Start to re-build kg
+2026-05-08 14:47:23.347920: KG built!
+2026-05-08 14:47:23.407834: Epoch 24/25, Train: Loss = 0.2216, recLoss = 0.1501, clLoss = 0.0714, diLoss = 0.0046, UKGCLoss = 0.0001  
+2026-05-08 14:47:23.417975: Test Epoch 24: HR@10=0.1786, HR@20=0.3095, HR@5=0.1190, MRR@10=0.0672, MRR@20=0.0761, MRR@5=0.0593, NDCG@10=0.0602, NDCG@20=0.0816, NDCG@5=0.0478, Recall@10=0.0901, Recall@20=0.1586, Recall@5=0.0596, NDCG=0.0816, Recall=0.1586
+
+======================================================================
+Best epoch : 24 , Recall@20 : 0.1586 , NDCG@20 : 0.0816
+======================================================================
+root@autodl-container-44db45aec7-f5e3577a:~/autodl-tmp/recom/myDiffKG# python Main.py --data mykg --no_ssl
+2026-05-08 14:47:32.773776: Start
+Begin to load knowledge graph triples ...
+Loading KG: 100%|##################################################################################################################| 2692/2692 [00:00<00:00, 492479.01it/s]
+kg shape:  (1347, 1347)
+number of edges in KG:  2692
+2026-05-08 14:47:36.779355: Load Data
+USER 110 ITEM 1347
+NUM OF INTERACTIONS 6008
+2026-05-08 14:47:36.819682: Model Prepared
+2026-05-08 14:47:36.819725: Model Initialized
+2026-05-08 14:47:36.864159: Diffusion Step 1/1
+2026-05-08 14:47:36.864171: Start to re-build kg
+2026-05-08 14:47:36.984553: KG built!
+2026-05-08 14:47:37.029920: Epoch 0/25, Train: Loss = 0.7047, recLoss = 0.7046, clLoss = 0.0000, diLoss = 0.0142, UKGCLoss = 0.0004  
+2026-05-08 14:47:37.040489: Test Epoch 0: HR@10=0.0000, HR@20=0.0952, HR@5=0.0000, MRR@10=0.0000, MRR@20=0.0070, MRR@5=0.0000, NDCG@10=0.0000, NDCG@20=0.0115, NDCG@5=0.0000, Recall@10=0.0000, Recall@20=0.0335, Recall@5=0.0000, NDCG=0.0115, Recall=0.0335
+
+2026-05-08 14:47:37.077275: Diffusion Step 1/1
+2026-05-08 14:47:37.077286: Start to re-build kg
+2026-05-08 14:47:37.196245: KG built!
+2026-05-08 14:47:37.240975: Epoch 1/25, Train: Loss = 0.5954, recLoss = 0.5953, clLoss = 0.0000, diLoss = 0.0096, UKGCLoss = 0.0003  
+2026-05-08 14:47:37.251447: Test Epoch 1: HR@10=0.0833, HR@20=0.1905, HR@5=0.0357, MRR@10=0.0146, MRR@20=0.0216, MRR@5=0.0087, NDCG@10=0.0179, NDCG@20=0.0298, NDCG@5=0.0074, Recall@10=0.0331, Recall@20=0.0685, Recall@5=0.0103, NDCG=0.0298, Recall=0.0685
+
+2026-05-08 14:47:37.288045: Diffusion Step 1/1
+2026-05-08 14:47:37.288076: Start to re-build kg
+2026-05-08 14:47:37.408707: KG built!
+2026-05-08 14:47:37.453415: Epoch 2/25, Train: Loss = 0.4634, recLoss = 0.4634, clLoss = 0.0000, diLoss = 0.0099, UKGCLoss = 0.0002  
+2026-05-08 14:47:37.463897: Test Epoch 2: HR@10=0.1548, HR@20=0.2262, HR@5=0.0476, MRR@10=0.0259, MRR@20=0.0305, MRR@5=0.0127, NDCG@10=0.0314, NDCG@20=0.0424, NDCG@5=0.0126, Recall@10=0.0621, Recall@20=0.1002, Recall@5=0.0222, NDCG=0.0424, Recall=0.1002
+
+2026-05-08 14:47:37.500245: Diffusion Step 1/1
+2026-05-08 14:47:37.500263: Start to re-build kg
+2026-05-08 14:47:37.619426: KG built!
+2026-05-08 14:47:37.682457: Epoch 3/25, Train: Loss = 0.3488, recLoss = 0.3487, clLoss = 0.0000, diLoss = 0.0091, UKGCLoss = 0.0002  
+2026-05-08 14:47:37.692963: Test Epoch 3: HR@10=0.1667, HR@20=0.2619, HR@5=0.0595, MRR@10=0.0352, MRR@20=0.0417, MRR@5=0.0212, NDCG@10=0.0384, NDCG@20=0.0540, NDCG@5=0.0177, Recall@10=0.0720, Recall@20=0.1228, Recall@5=0.0281, NDCG=0.0540, Recall=0.1228
+
+2026-05-08 14:47:37.729167: Diffusion Step 1/1
+2026-05-08 14:47:37.729197: Start to re-build kg
+2026-05-08 14:47:37.848176: KG built!
+2026-05-08 14:47:37.892485: Epoch 4/25, Train: Loss = 0.2723, recLoss = 0.2723, clLoss = 0.0000, diLoss = 0.0082, UKGCLoss = 0.0001  
+2026-05-08 14:47:37.903002: Test Epoch 4: HR@10=0.1786, HR@20=0.2500, HR@5=0.0833, MRR@10=0.0377, MRR@20=0.0422, MRR@5=0.0256, NDCG@10=0.0416, NDCG@20=0.0541, NDCG@5=0.0249, Recall@10=0.0760, Recall@20=0.1190, Recall@5=0.0333, NDCG=0.0541, Recall=0.1190
+
+2026-05-08 14:47:37.939354: Diffusion Step 1/1
+2026-05-08 14:47:37.939372: Start to re-build kg
+2026-05-08 14:47:38.058636: KG built!
+2026-05-08 14:47:38.102814: Epoch 5/25, Train: Loss = 0.2293, recLoss = 0.2293, clLoss = 0.0000, diLoss = 0.0079, UKGCLoss = 0.0001  
+2026-05-08 14:47:38.113320: Test Epoch 5: HR@10=0.1667, HR@20=0.2738, HR@5=0.0952, MRR@10=0.0405, MRR@20=0.0472, MRR@5=0.0312, NDCG@10=0.0429, NDCG@20=0.0585, NDCG@5=0.0308, Recall@10=0.0773, Recall@20=0.1279, Recall@5=0.0452, NDCG=0.0585, Recall=0.1279
+
+2026-05-08 14:47:38.149935: Diffusion Step 1/1
+2026-05-08 14:47:38.149965: Start to re-build kg
+2026-05-08 14:47:38.269274: KG built!
+2026-05-08 14:47:38.314074: Epoch 6/25, Train: Loss = 0.1949, recLoss = 0.1949, clLoss = 0.0000, diLoss = 0.0070, UKGCLoss = 0.0001  
+2026-05-08 14:47:38.324529: Test Epoch 6: HR@10=0.1786, HR@20=0.2857, HR@5=0.0833, MRR@10=0.0491, MRR@20=0.0560, MRR@5=0.0367, NDCG@10=0.0465, NDCG@20=0.0624, NDCG@5=0.0330, Recall@10=0.0766, Recall@20=0.1296, Recall@5=0.0376, NDCG=0.0624, Recall=0.1296
+
+2026-05-08 14:47:38.360632: Diffusion Step 1/1
+2026-05-08 14:47:38.360662: Start to re-build kg
+2026-05-08 14:47:38.486031: KG built!
+2026-05-08 14:47:38.537692: Epoch 7/25, Train: Loss = 0.1745, recLoss = 0.1745, clLoss = 0.0000, diLoss = 0.0072, UKGCLoss = 0.0001  
+2026-05-08 14:47:38.550419: Test Epoch 7: HR@10=0.1667, HR@20=0.2738, HR@5=0.0952, MRR@10=0.0514, MRR@20=0.0589, MRR@5=0.0423, NDCG@10=0.0450, NDCG@20=0.0622, NDCG@5=0.0333, Recall@10=0.0706, Recall@20=0.1281, Recall@5=0.0366, NDCG=0.0622, Recall=0.1281
+
+2026-05-08 14:47:38.597608: Diffusion Step 1/1
+2026-05-08 14:47:38.597638: Start to re-build kg
+2026-05-08 14:47:38.738500: KG built!
+2026-05-08 14:47:38.793985: Epoch 8/25, Train: Loss = 0.1692, recLoss = 0.1692, clLoss = 0.0000, diLoss = 0.0064, UKGCLoss = 0.0001  
+2026-05-08 14:47:38.808178: Test Epoch 8: HR@10=0.1667, HR@20=0.2738, HR@5=0.1071, MRR@10=0.0574, MRR@20=0.0648, MRR@5=0.0500, NDCG@10=0.0448, NDCG@20=0.0648, NDCG@5=0.0358, Recall@10=0.0611, Recall@20=0.1304, Recall@5=0.0392, NDCG=0.0648, Recall=0.1304
+
+2026-05-08 14:47:38.855624: Diffusion Step 1/1
+2026-05-08 14:47:38.855677: Start to re-build kg
+2026-05-08 14:47:39.027578: KG built!
+2026-05-08 14:47:39.096265: Epoch 9/25, Train: Loss = 0.1505, recLoss = 0.1505, clLoss = 0.0000, diLoss = 0.0067, UKGCLoss = 0.0001  
+2026-05-08 14:47:39.112214: Test Epoch 9: HR@10=0.1786, HR@20=0.2738, HR@5=0.1071, MRR@10=0.0599, MRR@20=0.0662, MRR@5=0.0514, NDCG@10=0.0486, NDCG@20=0.0620, NDCG@5=0.0353, Recall@10=0.0723, Recall@20=0.1172, Recall@5=0.0362, NDCG=0.0620, Recall=0.1172
+
+2026-05-08 14:47:39.167481: Diffusion Step 1/1
+2026-05-08 14:47:39.167535: Start to re-build kg
+2026-05-08 14:47:39.342437: KG built!
+2026-05-08 14:47:39.415379: Epoch 10/25, Train: Loss = 0.1383, recLoss = 0.1383, clLoss = 0.0000, diLoss = 0.0061, UKGCLoss = 0.0001  
+2026-05-08 14:47:39.432082: Test Epoch 10: HR@10=0.1548, HR@20=0.2738, HR@5=0.0833, MRR@10=0.0561, MRR@20=0.0644, MRR@5=0.0460, NDCG@10=0.0437, NDCG@20=0.0618, NDCG@5=0.0305, Recall@10=0.0637, Recall@20=0.1188, Recall@5=0.0299, NDCG=0.0618, Recall=0.1188
+
+2026-05-08 14:47:39.494641: Diffusion Step 1/1
+2026-05-08 14:47:39.494681: Start to re-build kg
+2026-05-08 14:47:39.662284: KG built!
+2026-05-08 14:47:39.733962: Epoch 11/25, Train: Loss = 0.1308, recLoss = 0.1308, clLoss = 0.0000, diLoss = 0.0053, UKGCLoss = 0.0001  
+2026-05-08 14:47:39.749705: Test Epoch 11: HR@10=0.1786, HR@20=0.2857, HR@5=0.0833, MRR@10=0.0726, MRR@20=0.0799, MRR@5=0.0599, NDCG@10=0.0520, NDCG@20=0.0671, NDCG@5=0.0350, Recall@10=0.0736, Recall@20=0.1218, Recall@5=0.0299, NDCG=0.0671, Recall=0.1218
+
+2026-05-08 14:47:39.796150: Diffusion Step 1/1
+2026-05-08 14:47:39.796182: Start to re-build kg
+2026-05-08 14:47:39.951626: KG built!
+2026-05-08 14:47:40.049587: Epoch 12/25, Train: Loss = 0.1193, recLoss = 0.1193, clLoss = 0.0000, diLoss = 0.0062, UKGCLoss = 0.0001  
+2026-05-08 14:47:40.066298: Test Epoch 12: HR@10=0.1548, HR@20=0.3214, HR@5=0.0714, MRR@10=0.0627, MRR@20=0.0740, MRR@5=0.0516, NDCG@10=0.0460, NDCG@20=0.0732, NDCG@5=0.0319, Recall@10=0.0637, Recall@20=0.1538, Recall@5=0.0285, NDCG=0.0732, Recall=0.1538
+
+2026-05-08 14:47:40.124588: Diffusion Step 1/1
+2026-05-08 14:47:40.124634: Start to re-build kg
+2026-05-08 14:47:40.311621: KG built!
+2026-05-08 14:47:40.389283: Epoch 13/25, Train: Loss = 0.1199, recLoss = 0.1199, clLoss = 0.0000, diLoss = 0.0050, UKGCLoss = 0.0001  
+2026-05-08 14:47:40.406973: Test Epoch 13: HR@10=0.2024, HR@20=0.3333, HR@5=0.1071, MRR@10=0.0718, MRR@20=0.0811, MRR@5=0.0599, NDCG@10=0.0542, NDCG@20=0.0795, NDCG@5=0.0377, Recall@10=0.0825, Recall@20=0.1661, Recall@5=0.0369, NDCG=0.0795, Recall=0.1661
+
+2026-05-08 14:47:40.467546: Diffusion Step 1/1
+2026-05-08 14:47:40.467608: Start to re-build kg
+2026-05-08 14:47:40.666683: KG built!
+2026-05-08 14:47:40.743099: Epoch 14/25, Train: Loss = 0.1124, recLoss = 0.1124, clLoss = 0.0000, diLoss = 0.0052, UKGCLoss = 0.0001  
+2026-05-08 14:47:40.759627: Test Epoch 14: HR@10=0.1786, HR@20=0.3452, HR@5=0.0833, MRR@10=0.0602, MRR@20=0.0719, MRR@5=0.0476, NDCG@10=0.0543, NDCG@20=0.0819, NDCG@5=0.0344, Recall@10=0.0875, Recall@20=0.1743, Recall@5=0.0427, NDCG=0.0819, Recall=0.1743
+
+2026-05-08 14:47:40.819388: Diffusion Step 1/1
+2026-05-08 14:47:40.819442: Start to re-build kg
+2026-05-08 14:47:41.021042: KG built!
+2026-05-08 14:47:41.095908: Epoch 15/25, Train: Loss = 0.1044, recLoss = 0.1044, clLoss = 0.0000, diLoss = 0.0051, UKGCLoss = 0.0001  
+2026-05-08 14:47:41.113097: Test Epoch 15: HR@10=0.1905, HR@20=0.4048, HR@5=0.0952, MRR@10=0.0582, MRR@20=0.0720, MRR@5=0.0464, NDCG@10=0.0523, NDCG@20=0.0926, NDCG@5=0.0366, Recall@10=0.0875, Recall@20=0.2246, Recall@5=0.0519, NDCG=0.0926, Recall=0.2246
+
+2026-05-08 14:47:41.173467: Diffusion Step 1/1
+2026-05-08 14:47:41.173525: Start to re-build kg
+2026-05-08 14:47:41.377883: KG built!
+2026-05-08 14:47:41.457386: Epoch 16/25, Train: Loss = 0.1044, recLoss = 0.1043, clLoss = 0.0000, diLoss = 0.0047, UKGCLoss = 0.0001  
+2026-05-08 14:47:41.475656: Test Epoch 16: HR@10=0.2262, HR@20=0.3929, HR@5=0.0952, MRR@10=0.0648, MRR@20=0.0756, MRR@5=0.0486, NDCG@10=0.0659, NDCG@20=0.0909, NDCG@5=0.0401, Recall@10=0.1177, Recall@20=0.1948, Recall@5=0.0519, NDCG=0.0909, Recall=0.1948
+
+2026-05-08 14:47:41.538417: Diffusion Step 1/1
+2026-05-08 14:47:41.538469: Start to re-build kg
+2026-05-08 14:47:41.746309: KG built!
+2026-05-08 14:47:41.823952: Epoch 17/25, Train: Loss = 0.1003, recLoss = 0.1003, clLoss = 0.0000, diLoss = 0.0052, UKGCLoss = 0.0000  
+2026-05-08 14:47:41.834436: Test Epoch 17: HR@10=0.1548, HR@20=0.3333, HR@5=0.0833, MRR@10=0.0595, MRR@20=0.0717, MRR@5=0.0506, NDCG@10=0.0510, NDCG@20=0.0802, NDCG@5=0.0359, Recall@10=0.0843, Recall@20=0.1744, Recall@5=0.0456, NDCG=0.0802, Recall=0.1744
+
+2026-05-08 14:47:41.870743: Diffusion Step 1/1
+2026-05-08 14:47:41.870775: Start to re-build kg
+2026-05-08 14:47:42.012462: KG built!
+2026-05-08 14:47:42.057078: Epoch 18/25, Train: Loss = 0.0924, recLoss = 0.0923, clLoss = 0.0000, diLoss = 0.0051, UKGCLoss = 0.0000  
+2026-05-08 14:47:42.067497: Test Epoch 18: HR@10=0.1667, HR@20=0.3690, HR@5=0.0952, MRR@10=0.0769, MRR@20=0.0913, MRR@5=0.0683, NDCG@10=0.0560, NDCG@20=0.0900, NDCG@5=0.0401, Recall@10=0.0866, Recall@20=0.1880, Recall@5=0.0466, NDCG=0.0900, Recall=0.1880
+
+2026-05-08 14:47:42.104108: Diffusion Step 1/1
+2026-05-08 14:47:42.104140: Start to re-build kg
+2026-05-08 14:47:42.247983: KG built!
+2026-05-08 14:47:42.292879: Epoch 19/25, Train: Loss = 0.0893, recLoss = 0.0892, clLoss = 0.0000, diLoss = 0.0052, UKGCLoss = 0.0000  
+2026-05-08 14:47:42.303248: Test Epoch 19: HR@10=0.1905, HR@20=0.3095, HR@5=0.1190, MRR@10=0.0630, MRR@20=0.0704, MRR@5=0.0548, NDCG@10=0.0598, NDCG@20=0.0801, NDCG@5=0.0386, Recall@10=0.1069, Recall@20=0.1703, Recall@5=0.0450, NDCG=0.0801, Recall=0.1703
+
+2026-05-08 14:47:42.339588: Diffusion Step 1/1
+2026-05-08 14:47:42.339628: Start to re-build kg
+2026-05-08 14:47:42.484547: KG built!
+2026-05-08 14:47:42.548713: Epoch 20/25, Train: Loss = 0.0901, recLoss = 0.0900, clLoss = 0.0000, diLoss = 0.0041, UKGCLoss = 0.0000  
+2026-05-08 14:47:42.559101: Test Epoch 20: HR@10=0.2143, HR@20=0.3333, HR@5=0.1071, MRR@10=0.0716, MRR@20=0.0796, MRR@5=0.0577, NDCG@10=0.0643, NDCG@20=0.0866, NDCG@5=0.0404, Recall@10=0.1087, Recall@20=0.1806, Recall@5=0.0546, NDCG=0.0866, Recall=0.1806
+
+2026-05-08 14:47:42.595266: Diffusion Step 1/1
+2026-05-08 14:47:42.595296: Start to re-build kg
+2026-05-08 14:47:42.744536: KG built!
+2026-05-08 14:47:42.789049: Epoch 21/25, Train: Loss = 0.0892, recLoss = 0.0892, clLoss = 0.0000, diLoss = 0.0045, UKGCLoss = 0.0000  
+2026-05-08 14:47:42.799508: Test Epoch 21: HR@10=0.1786, HR@20=0.3810, HR@5=0.1667, MRR@10=0.0782, MRR@20=0.0923, MRR@5=0.0770, NDCG@10=0.0629, NDCG@20=0.1009, NDCG@5=0.0539, Recall@10=0.0933, Recall@20=0.2210, Recall@5=0.0728, NDCG=0.1009, Recall=0.2210
+
+2026-05-08 14:47:42.838251: Diffusion Step 1/1
+2026-05-08 14:47:42.838284: Start to re-build kg
+2026-05-08 14:47:42.986775: KG built!
+2026-05-08 14:47:43.031972: Epoch 22/25, Train: Loss = 0.0783, recLoss = 0.0782, clLoss = 0.0000, diLoss = 0.0043, UKGCLoss = 0.0000  
+2026-05-08 14:47:43.042380: Test Epoch 22: HR@10=0.2500, HR@20=0.4048, HR@5=0.1548, MRR@10=0.1011, MRR@20=0.1116, MRR@5=0.0891, NDCG@10=0.0763, NDCG@20=0.1032, NDCG@5=0.0561, Recall@10=0.1142, Recall@20=0.1941, Recall@5=0.0649, NDCG=0.1032, Recall=0.1941
+
+2026-05-08 14:47:43.078865: Diffusion Step 1/1
+2026-05-08 14:47:43.078897: Start to re-build kg
+2026-05-08 14:47:43.228737: KG built!
+2026-05-08 14:47:43.273915: Epoch 23/25, Train: Loss = 0.0770, recLoss = 0.0770, clLoss = 0.0000, diLoss = 0.0042, UKGCLoss = 0.0000  
+2026-05-08 14:47:43.284393: Test Epoch 23: HR@10=0.2619, HR@20=0.4167, HR@5=0.1548, MRR@10=0.0822, MRR@20=0.0930, MRR@5=0.0679, NDCG@10=0.0773, NDCG@20=0.1069, NDCG@5=0.0535, Recall@10=0.1255, Recall@20=0.2293, Recall@5=0.0768, NDCG=0.1069, Recall=0.2293
+
+2026-05-08 14:47:43.320980: Diffusion Step 1/1
+2026-05-08 14:47:43.321011: Start to re-build kg
+2026-05-08 14:47:43.471342: KG built!
+2026-05-08 14:47:43.516981: Epoch 24/25, Train: Loss = 0.0764, recLoss = 0.0763, clLoss = 0.0000, diLoss = 0.0039, UKGCLoss = 0.0000  
+2026-05-08 14:47:43.527415: Test Epoch 24: HR@10=0.2619, HR@20=0.3810, HR@5=0.1667, MRR@10=0.0955, MRR@20=0.1030, MRR@5=0.0825, NDCG@10=0.0858, NDCG@20=0.1057, NDCG@5=0.0654, Recall@10=0.1403, Recall@20=0.1985, Recall@5=0.0972, NDCG=0.1057, Recall=0.1985
+
+======================================================================
+Best epoch : 23 , Recall@20 : 0.2293 , NDCG@20 : 0.1069
+======================================================================
+root@autodl-container-44db45aec7-f5e3577a:~/autodl-tmp/recom/myDiffKG# python Main.py --data mykg --gpu 0     --batch 256 --tstBat 256     --triplet_num -1     --epoch 50 --tstEpoch 5     --cold_start_mode full     --cold_threshold 5     --cold_alpha 0.6     --sim_topk 10     --full_metrics     --metric_ks "[5,10,20]"
+2026-05-08 14:47:53.328103: Start
+Begin to load knowledge graph triples ...
+Loading KG: 100%|##################################################################################################################| 2692/2692 [00:00<00:00, 495744.04it/s]
+kg shape:  (1347, 1347)
+number of edges in KG:  2692
+2026-05-08 14:47:57.324377: Load Data
+USER 110 ITEM 1347
+NUM OF INTERACTIONS 6008
+2026-05-08 14:47:57.367125: Model Prepared
+2026-05-08 14:47:57.367171: Applying cold-start initialization (mode=full)
+[ColdStart] 冷启动用户 2/110(其中零交互 2)
+[ColdStart] 初始化完成: anchor-based=0, neighbor-based=0, zero-prior=2
+2026-05-08 14:47:57.371504: Cold-start initialization done
+2026-05-08 14:47:57.371522: Model Initialized
+2026-05-08 14:47:57.429290: Diffusion Step 5/5
+2026-05-08 14:47:57.429301: Start to re-build kg
+2026-05-08 14:47:57.557448: KG built!
+2026-05-08 14:47:57.894989: Epoch 0/50, Train: Loss = 0.6510, recLoss = 0.5494, clLoss = 0.1016, diLoss = 0.0348, UKGCLoss = 0.0007  
+2026-05-08 14:47:58.010892: Test Epoch 0: Coverage@10=0.3601, Coverage@20=0.5835, Coverage@5=0.2205, HR@10=0.1071, HR@20=0.1429, HR@5=0.0119, ILD@10=0.9917, ILD@20=0.9893, ILD@5=0.9893, MRR@10=0.0144, MRR@20=0.0169, MRR@5=0.0024, NDCG@10=0.0197, NDCG@20=0.0236, NDCG@5=0.0016, Recall@10=0.0389, Recall@20=0.0525, Recall@5=0.0003, NDCG=0.0236, Recall=0.0525, || ColdStart Buckets:, NDCG@10_bucket_0=0, NDCG@10_bucket_1-5=0, NDCG@10_bucket_21+=0.0230, NDCG@10_bucket_6-20=0, NDCG@20_bucket_0=0, NDCG@20_bucket_1-5=0, NDCG@20_bucket_21+=0.0275, NDCG@20_bucket_6-20=0, NDCG@5_bucket_0=0, NDCG@5_bucket_1-5=0, NDCG@5_bucket_21+=0.0018, NDCG@5_bucket_6-20=0, NumUsers_bucket_21+=72, NumUsers_bucket_6-20=12, Recall@10_bucket_0=0, Recall@10_bucket_1-5=0, Recall@10_bucket_21+=0.0454, Recall@10_bucket_6-20=0, Recall@20_bucket_0=0, Recall@20_bucket_1-5=0, Recall@20_bucket_21+=0.0613, Recall@20_bucket_6-20=0, Recall@5_bucket_0=0, Recall@5_bucket_1-5=0, Recall@5_bucket_21+=0.0004, Recall@5_bucket_6-20=0
+
+2026-05-08 14:47:58.059611: Diffusion Step 5/5
+2026-05-08 14:47:58.059642: Start to re-build kg
+2026-05-08 14:47:58.185756: KG built!
+2026-05-08 14:47:58.521840: Epoch 1/50, Train: Loss = 0.4322, recLoss = 0.3188, clLoss = 0.1133, diLoss = 0.0242, UKGCLoss = 0.0004  
+
+2026-05-08 14:47:58.599166: Diffusion Step 5/5
+2026-05-08 14:47:58.599198: Start to re-build kg
+2026-05-08 14:47:58.726533: KG built!
+2026-05-08 14:47:59.063467: Epoch 2/50, Train: Loss = 0.3338, recLoss = 0.2145, clLoss = 0.1192, diLoss = 0.0237, UKGCLoss = 0.0003  
+
+2026-05-08 14:47:59.141140: Diffusion Step 5/5
+2026-05-08 14:47:59.141171: Start to re-build kg
+2026-05-08 14:47:59.269361: KG built!
+2026-05-08 14:47:59.605319: Epoch 3/50, Train: Loss = 0.2800, recLoss = 0.1749, clLoss = 0.1051, diLoss = 0.0215, UKGCLoss = 0.0003  
+
+2026-05-08 14:47:59.683368: Diffusion Step 5/5
+2026-05-08 14:47:59.683400: Start to re-build kg
+2026-05-08 14:47:59.813037: KG built!
+2026-05-08 14:48:00.138324: Epoch 4/50, Train: Loss = 0.2463, recLoss = 0.1483, clLoss = 0.0979, diLoss = 0.0206, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:00.219457: Diffusion Step 5/5
+2026-05-08 14:48:00.219487: Start to re-build kg
+2026-05-08 14:48:00.353434: KG built!
+2026-05-08 14:48:00.687973: Epoch 5/50, Train: Loss = 0.2202, recLoss = 0.1272, clLoss = 0.0929, diLoss = 0.0207, UKGCLoss = 0.0002  
+2026-05-08 14:48:00.802889: Test Epoch 5: Coverage@10=0.4128, Coverage@20=0.6273, Coverage@5=0.2398, HR@10=0.2143, HR@20=0.2976, HR@5=0.1190, ILD@10=0.9724, ILD@20=0.9775, ILD@5=0.9702, MRR@10=0.0835, MRR@20=0.0891, MRR@5=0.0708, NDCG@10=0.0665, NDCG@20=0.0860, NDCG@5=0.0510, Recall@10=0.0885, Recall@20=0.1539, Recall@5=0.0539, NDCG=0.0860, Recall=0.1539, || ColdStart Buckets:, NDCG@10_bucket_0=0, NDCG@10_bucket_1-5=0, NDCG@10_bucket_21+=0.0568, NDCG@10_bucket_6-20=0.1250, NDCG@20_bucket_0=0, NDCG@20_bucket_1-5=0, NDCG@20_bucket_21+=0.0741, NDCG@20_bucket_6-20=0.1570, NDCG@5_bucket_0=0, NDCG@5_bucket_1-5=0, NDCG@5_bucket_21+=0.0413, NDCG@5_bucket_6-20=0.1089, NumUsers_bucket_21+=72, NumUsers_bucket_6-20=12, Recall@10_bucket_0=0, Recall@10_bucket_1-5=0, Recall@10_bucket_21+=0.0755, Recall@10_bucket_6-20=0.1667, Recall@20_bucket_0=0, Recall@20_bucket_1-5=0, Recall@20_bucket_21+=0.1309, Recall@20_bucket_6-20=0.2917, Recall@5_bucket_0=0, Recall@5_bucket_1-5=0, Recall@5_bucket_21+=0.0420, Recall@5_bucket_6-20=0.1250
+
+2026-05-08 14:48:00.851784: Diffusion Step 5/5
+2026-05-08 14:48:00.851816: Start to re-build kg
+2026-05-08 14:48:00.990443: KG built!
+2026-05-08 14:48:01.328147: Epoch 6/50, Train: Loss = 0.2025, recLoss = 0.1131, clLoss = 0.0894, diLoss = 0.0162, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:01.405804: Diffusion Step 5/5
+2026-05-08 14:48:01.405836: Start to re-build kg
+2026-05-08 14:48:01.548740: KG built!
+2026-05-08 14:48:01.885202: Epoch 7/50, Train: Loss = 0.1892, recLoss = 0.1025, clLoss = 0.0866, diLoss = 0.0152, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:01.964269: Diffusion Step 5/5
+2026-05-08 14:48:01.964302: Start to re-build kg
+2026-05-08 14:48:02.111619: KG built!
+2026-05-08 14:48:02.448397: Epoch 8/50, Train: Loss = 0.1791, recLoss = 0.0955, clLoss = 0.0835, diLoss = 0.0144, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:02.525106: Diffusion Step 5/5
+2026-05-08 14:48:02.525138: Start to re-build kg
+2026-05-08 14:48:02.694746: KG built!
+2026-05-08 14:48:03.034304: Epoch 9/50, Train: Loss = 0.1672, recLoss = 0.0875, clLoss = 0.0796, diLoss = 0.0157, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:03.111971: Diffusion Step 5/5
+2026-05-08 14:48:03.112001: Start to re-build kg
+2026-05-08 14:48:03.266121: KG built!
+2026-05-08 14:48:03.607143: Epoch 10/50, Train: Loss = 0.1593, recLoss = 0.0822, clLoss = 0.0771, diLoss = 0.0131, UKGCLoss = 0.0002  
+2026-05-08 14:48:03.723996: Test Epoch 10: Coverage@10=0.4157, Coverage@20=0.6437, Coverage@5=0.2361, HR@10=0.2500, HR@20=0.3214, HR@5=0.1905, ILD@10=0.9704, ILD@20=0.9776, ILD@5=0.9736, MRR@10=0.1087, MRR@20=0.1140, MRR@5=0.1020, NDCG@10=0.0892, NDCG@20=0.1025, NDCG@5=0.0804, Recall@10=0.1199, Recall@20=0.1620, Recall@5=0.0998, NDCG=0.1025, Recall=0.1620, || ColdStart Buckets:, NDCG@10_bucket_0=0, NDCG@10_bucket_1-5=0, NDCG@10_bucket_21+=0.0668, NDCG@10_bucket_6-20=0.2237, NDCG@20_bucket_0=0, NDCG@20_bucket_1-5=0, NDCG@20_bucket_21+=0.0823, NDCG@20_bucket_6-20=0.2237, NDCG@5_bucket_0=0, NDCG@5_bucket_1-5=0, NDCG@5_bucket_21+=0.0590, NDCG@5_bucket_6-20=0.2083, NumUsers_bucket_21+=72, NumUsers_bucket_6-20=12, Recall@10_bucket_0=0, Recall@10_bucket_1-5=0, Recall@10_bucket_21+=0.0844, Recall@10_bucket_6-20=0.3333, Recall@20_bucket_0=0, Recall@20_bucket_1-5=0, Recall@20_bucket_21+=0.1334, Recall@20_bucket_6-20=0.3333, Recall@5_bucket_0=0, Recall@5_bucket_1-5=0, Recall@5_bucket_21+=0.0679, Recall@5_bucket_6-20=0.2917
+
+2026-05-08 14:48:03.773114: Diffusion Step 5/5
+2026-05-08 14:48:03.773144: Start to re-build kg
+2026-05-08 14:48:03.928838: KG built!
+2026-05-08 14:48:04.270678: Epoch 11/50, Train: Loss = 0.1512, recLoss = 0.0758, clLoss = 0.0753, diLoss = 0.0130, UKGCLoss = 0.0001  
+
+2026-05-08 14:48:04.348721: Diffusion Step 5/5
+2026-05-08 14:48:04.348752: Start to re-build kg
+2026-05-08 14:48:04.506689: KG built!
+2026-05-08 14:48:04.845295: Epoch 12/50, Train: Loss = 0.1435, recLoss = 0.0694, clLoss = 0.0741, diLoss = 0.0118, UKGCLoss = 0.0001  
+
+2026-05-08 14:48:04.920661: Diffusion Step 5/5
+2026-05-08 14:48:04.920692: Start to re-build kg
+2026-05-08 14:48:05.080203: KG built!
+2026-05-08 14:48:05.417581: Epoch 13/50, Train: Loss = 0.1392, recLoss = 0.0669, clLoss = 0.0722, diLoss = 0.0121, UKGCLoss = 0.0001  
+
+2026-05-08 14:48:05.492650: Diffusion Step 5/5
+2026-05-08 14:48:05.492684: Start to re-build kg
+2026-05-08 14:48:05.652365: KG built!
+2026-05-08 14:48:05.990386: Epoch 14/50, Train: Loss = 0.1351, recLoss = 0.0647, clLoss = 0.0703, diLoss = 0.0135, UKGCLoss = 0.0001  
+
+2026-05-08 14:48:06.065229: Diffusion Step 5/5
+2026-05-08 14:48:06.065262: Start to re-build kg
+2026-05-08 14:48:06.224866: KG built!
+2026-05-08 14:48:06.564266: Epoch 15/50, Train: Loss = 0.1298, recLoss = 0.0608, clLoss = 0.0690, diLoss = 0.0122, UKGCLoss = 0.0001  
+2026-05-08 14:48:06.679882: Test Epoch 15: Coverage@10=0.4209, Coverage@20=0.6474, Coverage@5=0.2428, HR@10=0.2738, HR@20=0.3571, HR@5=0.1548, ILD@10=0.9716, ILD@20=0.9771, ILD@5=0.9691, MRR@10=0.1175, MRR@20=0.1236, MRR@5=0.0998, NDCG@10=0.0885, NDCG@20=0.1110, NDCG@5=0.0651, Recall@10=0.1284, Recall@20=0.1952, Recall@5=0.0733, NDCG=0.1110, Recall=0.1952, || ColdStart Buckets:, NDCG@10_bucket_0=0, NDCG@10_bucket_1-5=0, NDCG@10_bucket_21+=0.0651, NDCG@10_bucket_6-20=0.2295, NDCG@20_bucket_0=0, NDCG@20_bucket_1-5=0, NDCG@20_bucket_21+=0.0855, NDCG@20_bucket_6-20=0.2641, NDCG@5_bucket_0=0, NDCG@5_bucket_1-5=0, NDCG@5_bucket_21+=0.0377, NDCG@5_bucket_6-20=0.2295, NumUsers_bucket_21+=72, NumUsers_bucket_6-20=12, Recall@10_bucket_0=0, Recall@10_bucket_1-5=0, Recall@10_bucket_21+=0.1082, Recall@10_bucket_6-20=0.2500, Recall@20_bucket_0=0, Recall@20_bucket_1-5=0, Recall@20_bucket_21+=0.1652, Recall@20_bucket_6-20=0.3750, Recall@5_bucket_0=0, Recall@5_bucket_1-5=0, Recall@5_bucket_21+=0.0439, Recall@5_bucket_6-20=0.2500
+
+2026-05-08 14:48:06.728913: Diffusion Step 5/5
+2026-05-08 14:48:06.728943: Start to re-build kg
+2026-05-08 14:48:06.889386: KG built!
+2026-05-08 14:48:07.225949: Epoch 16/50, Train: Loss = 0.1252, recLoss = 0.0573, clLoss = 0.0678, diLoss = 0.0106, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:07.303906: Diffusion Step 5/5
+2026-05-08 14:48:07.303937: Start to re-build kg
+2026-05-08 14:48:07.464172: KG built!
+2026-05-08 14:48:07.801251: Epoch 17/50, Train: Loss = 0.1220, recLoss = 0.0553, clLoss = 0.0667, diLoss = 0.0133, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:07.879095: Diffusion Step 5/5
+2026-05-08 14:48:07.879127: Start to re-build kg
+2026-05-08 14:48:08.039888: KG built!
+2026-05-08 14:48:08.381376: Epoch 18/50, Train: Loss = 0.1171, recLoss = 0.0519, clLoss = 0.0652, diLoss = 0.0107, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:08.459424: Diffusion Step 5/5
+2026-05-08 14:48:08.459457: Start to re-build kg
+2026-05-08 14:48:08.620528: KG built!
+2026-05-08 14:48:08.959259: Epoch 19/50, Train: Loss = 0.1128, recLoss = 0.0496, clLoss = 0.0632, diLoss = 0.0102, UKGCLoss = 0.0004  
+
+2026-05-08 14:48:09.037375: Diffusion Step 5/5
+2026-05-08 14:48:09.037406: Start to re-build kg
+2026-05-08 14:48:09.198570: KG built!
+2026-05-08 14:48:09.535858: Epoch 20/50, Train: Loss = 0.1108, recLoss = 0.0473, clLoss = 0.0635, diLoss = 0.0115, UKGCLoss = 0.0003  
+2026-05-08 14:48:09.652089: Test Epoch 20: Coverage@10=0.4076, Coverage@20=0.6340, Coverage@5=0.2428, HR@10=0.2381, HR@20=0.4048, HR@5=0.1667, ILD@10=0.9728, ILD@20=0.9770, ILD@5=0.9671, MRR@10=0.1252, MRR@20=0.1367, MRR@5=0.1159, NDCG@10=0.0923, NDCG@20=0.1220, NDCG@5=0.0781, Recall@10=0.1133, Recall@20=0.2144, Recall@5=0.0821, NDCG=0.1220, Recall=0.2144, || ColdStart Buckets:, NDCG@10_bucket_0=0, NDCG@10_bucket_1-5=0, NDCG@10_bucket_21+=0.0584, NDCG@10_bucket_6-20=0.2959, NDCG@20_bucket_0=0, NDCG@20_bucket_1-5=0, NDCG@20_bucket_21+=0.0875, NDCG@20_bucket_6-20=0.3290, NDCG@5_bucket_0=0, NDCG@5_bucket_1-5=0, NDCG@5_bucket_21+=0.0418, NDCG@5_bucket_6-20=0.2959, NumUsers_bucket_21+=72, NumUsers_bucket_6-20=12, Recall@10_bucket_0=0, Recall@10_bucket_1-5=0, Recall@10_bucket_21+=0.0767, Recall@10_bucket_6-20=0.3333, Recall@20_bucket_0=0, Recall@20_bucket_1-5=0, Recall@20_bucket_21+=0.1738, Recall@20_bucket_6-20=0.4583, Recall@5_bucket_0=0, Recall@5_bucket_1-5=0, Recall@5_bucket_21+=0.0403, Recall@5_bucket_6-20=0.3333
+
+2026-05-08 14:48:09.701102: Diffusion Step 5/5
+2026-05-08 14:48:09.701133: Start to re-build kg
+2026-05-08 14:48:09.862586: KG built!
+2026-05-08 14:48:10.199103: Epoch 21/50, Train: Loss = 0.1073, recLoss = 0.0461, clLoss = 0.0611, diLoss = 0.0100, UKGCLoss = 0.0003  
+
+2026-05-08 14:48:10.276375: Diffusion Step 5/5
+2026-05-08 14:48:10.276407: Start to re-build kg
+2026-05-08 14:48:10.437941: KG built!
+2026-05-08 14:48:10.774368: Epoch 22/50, Train: Loss = 0.1031, recLoss = 0.0427, clLoss = 0.0604, diLoss = 0.0114, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:10.852217: Diffusion Step 5/5
+2026-05-08 14:48:10.852249: Start to re-build kg
+2026-05-08 14:48:11.014499: KG built!
+2026-05-08 14:48:11.357907: Epoch 23/50, Train: Loss = 0.1019, recLoss = 0.0418, clLoss = 0.0600, diLoss = 0.0114, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:11.434640: Diffusion Step 5/5
+2026-05-08 14:48:11.434669: Start to re-build kg
+2026-05-08 14:48:11.596204: KG built!
+2026-05-08 14:48:11.934405: Epoch 24/50, Train: Loss = 0.0986, recLoss = 0.0394, clLoss = 0.0591, diLoss = 0.0109, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:12.011713: Diffusion Step 5/5
+2026-05-08 14:48:12.011744: Start to re-build kg
+2026-05-08 14:48:12.192390: KG built!
+2026-05-08 14:48:12.532667: Epoch 25/50, Train: Loss = 0.0968, recLoss = 0.0383, clLoss = 0.0585, diLoss = 0.0127, UKGCLoss = 0.0002  
+2026-05-08 14:48:12.648574: Test Epoch 25: Coverage@10=0.4120, Coverage@20=0.6310, Coverage@5=0.2376, HR@10=0.2024, HR@20=0.3333, HR@5=0.0833, ILD@10=0.9709, ILD@20=0.9785, ILD@5=0.9676, MRR@10=0.0522, MRR@20=0.0604, MRR@5=0.0361, NDCG@10=0.0494, NDCG@20=0.0696, NDCG@5=0.0296, Recall@10=0.0847, Recall@20=0.1526, Recall@5=0.0388, NDCG=0.0696, Recall=0.1526, || ColdStart Buckets:, NDCG@10_bucket_0=0, NDCG@10_bucket_1-5=0, NDCG@10_bucket_21+=0.0372, NDCG@10_bucket_6-20=0.1228, NDCG@20_bucket_0=0, NDCG@20_bucket_1-5=0, NDCG@20_bucket_21+=0.0571, NDCG@20_bucket_6-20=0.1447, NDCG@5_bucket_0=0, NDCG@5_bucket_1-5=0, NDCG@5_bucket_21+=0.0171, NDCG@5_bucket_6-20=0.1046, NumUsers_bucket_21+=72, NumUsers_bucket_6-20=12, Recall@10_bucket_0=0, Recall@10_bucket_1-5=0, Recall@10_bucket_21+=0.0640, Recall@10_bucket_6-20=0.2083, Recall@20_bucket_0=0, Recall@20_bucket_1-5=0, Recall@20_bucket_21+=0.1294, Recall@20_bucket_6-20=0.2917, Recall@5_bucket_0=0, Recall@5_bucket_1-5=0, Recall@5_bucket_21+=0.0175, Recall@5_bucket_6-20=0.1667
+
+2026-05-08 14:48:12.697481: Diffusion Step 5/5
+2026-05-08 14:48:12.697513: Start to re-build kg
+2026-05-08 14:48:12.860887: KG built!
+2026-05-08 14:48:13.204826: Epoch 26/50, Train: Loss = 0.0956, recLoss = 0.0376, clLoss = 0.0580, diLoss = 0.0117, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:13.281428: Diffusion Step 5/5
+2026-05-08 14:48:13.281460: Start to re-build kg
+2026-05-08 14:48:13.446053: KG built!
+2026-05-08 14:48:13.706405: Epoch 27/50, Train: Loss = 0.0931, recLoss = 0.0361, clLoss = 0.0569, diLoss = 0.0099, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:13.771501: Diffusion Step 5/5
+2026-05-08 14:48:13.771532: Start to re-build kg
+2026-05-08 14:48:13.934467: KG built!
+2026-05-08 14:48:14.236997: Epoch 28/50, Train: Loss = 0.0922, recLoss = 0.0355, clLoss = 0.0566, diLoss = 0.0098, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:14.310848: Diffusion Step 5/5
+2026-05-08 14:48:14.310877: Start to re-build kg
+2026-05-08 14:48:14.473889: KG built!
+2026-05-08 14:48:14.812168: Epoch 29/50, Train: Loss = 0.0878, recLoss = 0.0321, clLoss = 0.0555, diLoss = 0.0103, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:14.886497: Diffusion Step 5/5
+2026-05-08 14:48:14.886530: Start to re-build kg
+2026-05-08 14:48:15.049649: KG built!
+2026-05-08 14:48:15.387651: Epoch 30/50, Train: Loss = 0.0888, recLoss = 0.0329, clLoss = 0.0558, diLoss = 0.0113, UKGCLoss = 0.0002  
+2026-05-08 14:48:15.506256: Test Epoch 30: Coverage@10=0.3771, Coverage@20=0.5999, Coverage@5=0.2183, HR@10=0.2143, HR@20=0.3095, HR@5=0.1310, ILD@10=0.9688, ILD@20=0.9777, ILD@5=0.9626, MRR@10=0.0880, MRR@20=0.0942, MRR@5=0.0764, NDCG@10=0.0719, NDCG@20=0.0877, NDCG@5=0.0539, Recall@10=0.1005, Recall@20=0.1498, Recall@5=0.0624, NDCG=0.0877, Recall=0.1498, || ColdStart Buckets:, NDCG@10_bucket_0=0, NDCG@10_bucket_1-5=0, NDCG@10_bucket_21+=0.0381, NDCG@10_bucket_6-20=0.2748, NDCG@20_bucket_0=0, NDCG@20_bucket_1-5=0, NDCG@20_bucket_21+=0.0565, NDCG@20_bucket_6-20=0.2748, NDCG@5_bucket_0=0, NDCG@5_bucket_1-5=0, NDCG@5_bucket_21+=0.0201, NDCG@5_bucket_6-20=0.2566, NumUsers_bucket_21+=72, NumUsers_bucket_6-20=12, Recall@10_bucket_0=0, Recall@10_bucket_1-5=0, Recall@10_bucket_21+=0.0548, Recall@10_bucket_6-20=0.3750, Recall@20_bucket_0=0, Recall@20_bucket_1-5=0, Recall@20_bucket_21+=0.1122, Recall@20_bucket_6-20=0.3750, Recall@5_bucket_0=0, Recall@5_bucket_1-5=0, Recall@5_bucket_21+=0.0172, Recall@5_bucket_6-20=0.3333
+
+2026-05-08 14:48:15.556373: Diffusion Step 5/5
+2026-05-08 14:48:15.556408: Start to re-build kg
+2026-05-08 14:48:15.725266: KG built!
+2026-05-08 14:48:16.091091: Epoch 31/50, Train: Loss = 0.0846, recLoss = 0.0303, clLoss = 0.0543, diLoss = 0.0110, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:16.166780: Diffusion Step 5/5
+2026-05-08 14:48:16.166815: Start to re-build kg
+2026-05-08 14:48:16.340202: KG built!
+2026-05-08 14:48:16.722359: Epoch 32/50, Train: Loss = 0.0836, recLoss = 0.0303, clLoss = 0.0531, diLoss = 0.0101, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:16.809339: Diffusion Step 5/5
+2026-05-08 14:48:16.809373: Start to re-build kg
+2026-05-08 14:48:17.017145: KG built!
+2026-05-08 14:48:17.527752: Epoch 33/50, Train: Loss = 0.0812, recLoss = 0.0289, clLoss = 0.0522, diLoss = 0.0073, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:17.625620: Diffusion Step 5/5
+2026-05-08 14:48:17.625671: Start to re-build kg
+2026-05-08 14:48:17.816437: KG built!
+2026-05-08 14:48:18.226253: Epoch 34/50, Train: Loss = 0.0796, recLoss = 0.0283, clLoss = 0.0511, diLoss = 0.0091, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:18.299515: Diffusion Step 5/5
+2026-05-08 14:48:18.299551: Start to re-build kg
+2026-05-08 14:48:18.481706: KG built!
+2026-05-08 14:48:19.042048: Epoch 35/50, Train: Loss = 0.0783, recLoss = 0.0267, clLoss = 0.0515, diLoss = 0.0107, UKGCLoss = 0.0002  
+2026-05-08 14:48:19.200417: Test Epoch 35: Coverage@10=0.3927, Coverage@20=0.6154, Coverage@5=0.2294, HR@10=0.2619, HR@20=0.3810, HR@5=0.1786, ILD@10=0.9733, ILD@20=0.9793, ILD@5=0.9718, MRR@10=0.0811, MRR@20=0.0895, MRR@5=0.0704, NDCG@10=0.0715, NDCG@20=0.0917, NDCG@5=0.0591, Recall@10=0.1134, Recall@20=0.1779, Recall@5=0.0851, NDCG=0.0917, Recall=0.1779, || ColdStart Buckets:, NDCG@10_bucket_0=0, NDCG@10_bucket_1-5=0, NDCG@10_bucket_21+=0.0519, NDCG@10_bucket_6-20=0.1887, NDCG@20_bucket_0=0, NDCG@20_bucket_1-5=0, NDCG@20_bucket_21+=0.0755, NDCG@20_bucket_6-20=0.1887, NDCG@5_bucket_0=0, NDCG@5_bucket_1-5=0, NDCG@5_bucket_21+=0.0427, NDCG@5_bucket_6-20=0.1572, NumUsers_bucket_21+=72, NumUsers_bucket_6-20=12, Recall@10_bucket_0=0, Recall@10_bucket_1-5=0, Recall@10_bucket_21+=0.0837, Recall@10_bucket_6-20=0.2917, Recall@20_bucket_0=0, Recall@20_bucket_1-5=0, Recall@20_bucket_21+=0.1589, Recall@20_bucket_6-20=0.2917, Recall@5_bucket_0=0, Recall@5_bucket_1-5=0, Recall@5_bucket_21+=0.0646, Recall@5_bucket_6-20=0.2083
+
+2026-05-08 14:48:19.278425: Diffusion Step 5/5
+2026-05-08 14:48:19.278476: Start to re-build kg
+2026-05-08 14:48:19.492460: KG built!
+2026-05-08 14:48:20.002617: Epoch 36/50, Train: Loss = 0.0780, recLoss = 0.0267, clLoss = 0.0512, diLoss = 0.0106, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:20.106617: Diffusion Step 5/5
+2026-05-08 14:48:20.106652: Start to re-build kg
+2026-05-08 14:48:20.345577: KG built!
+2026-05-08 14:48:20.905073: Epoch 37/50, Train: Loss = 0.0760, recLoss = 0.0258, clLoss = 0.0502, diLoss = 0.0107, UKGCLoss = 0.0002  
+
+2026-05-08 14:48:20.983163: Diffusion Step 5/5
+2026-05-08 14:48:20.983197: Start to re-build kg
+2026-05-08 14:48:21.145964: KG built!
+2026-05-08 14:48:21.482716: Epoch 38/50, Train: Loss = 0.0752, recLoss = 0.0253, clLoss = 0.0498, diLoss = 0.0094, UKGCLoss = 0.0003  
+
+2026-05-08 14:48:21.563305: Diffusion Step 5/5
+2026-05-08 14:48:21.563338: Start to re-build kg
+2026-05-08 14:48:21.725736: KG built!
+2026-05-08 14:48:22.062157: Epoch 39/50, Train: Loss = 0.0740, recLoss = 0.0252, clLoss = 0.0487, diLoss = 0.0100, UKGCLoss = 0.0003  
+
+2026-05-08 14:48:22.139386: Diffusion Step 5/5
+2026-05-08 14:48:22.139417: Start to re-build kg
+2026-05-08 14:48:22.301668: KG built!
+2026-05-08 14:48:22.638896: Epoch 40/50, Train: Loss = 0.0719, recLoss = 0.0232, clLoss = 0.0486, diLoss = 0.0099, UKGCLoss = 0.0003  
+2026-05-08 14:48:22.756174: Test Epoch 40: Coverage@10=0.3942, Coverage@20=0.6073, Coverage@5=0.2279, HR@10=0.2262, HR@20=0.3571, HR@5=0.1548, ILD@10=0.9739, ILD@20=0.9794, ILD@5=0.9687, MRR@10=0.0868, MRR@20=0.0963, MRR@5=0.0758, NDCG@10=0.0755, NDCG@20=0.0976, NDCG@5=0.0593, Recall@10=0.1136, Recall@20=0.1784, Recall@5=0.0752, NDCG=0.0976, Recall=0.1784, || ColdStart Buckets:, NDCG@10_bucket_0=0, NDCG@10_bucket_1-5=0, NDCG@10_bucket_21+=0.0539, NDCG@10_bucket_6-20=0.2055, NDCG@20_bucket_0=0, NDCG@20_bucket_1-5=0, NDCG@20_bucket_21+=0.0773, NDCG@20_bucket_6-20=0.2198, NDCG@5_bucket_0=0, NDCG@5_bucket_1-5=0, NDCG@5_bucket_21+=0.0377, NDCG@5_bucket_6-20=0.1885, NumUsers_bucket_21+=72, NumUsers_bucket_6-20=12, Recall@10_bucket_0=0, Recall@10_bucket_1-5=0, Recall@10_bucket_21+=0.0840, Recall@10_bucket_6-20=0.2917, Recall@20_bucket_0=0, Recall@20_bucket_1-5=0, Recall@20_bucket_21+=0.1526, Recall@20_bucket_6-20=0.3333, Recall@5_bucket_0=0, Recall@5_bucket_1-5=0, Recall@5_bucket_21+=0.0461, Recall@5_bucket_6-20=0.2500
+
+2026-05-08 14:48:22.804952: Diffusion Step 5/5
+2026-05-08 14:48:22.804988: Start to re-build kg
+2026-05-08 14:48:22.967302: KG built!
+2026-05-08 14:48:23.302917: Epoch 41/50, Train: Loss = 0.0703, recLoss = 0.0218, clLoss = 0.0484, diLoss = 0.0084, UKGCLoss = 0.0004  
+
+2026-05-08 14:48:23.380418: Diffusion Step 5/5
+2026-05-08 14:48:23.380451: Start to re-build kg
+2026-05-08 14:48:23.542557: KG built!
+2026-05-08 14:48:23.881569: Epoch 42/50, Train: Loss = 0.0701, recLoss = 0.0224, clLoss = 0.0475, diLoss = 0.0087, UKGCLoss = 0.0003  
+
+2026-05-08 14:48:23.961483: Diffusion Step 5/5
+2026-05-08 14:48:23.961514: Start to re-build kg
+2026-05-08 14:48:24.140599: KG built!
+2026-05-08 14:48:24.478691: Epoch 43/50, Train: Loss = 0.0699, recLoss = 0.0217, clLoss = 0.0481, diLoss = 0.0096, UKGCLoss = 0.0004  
+
+2026-05-08 14:48:24.556253: Diffusion Step 5/5
+2026-05-08 14:48:24.556286: Start to re-build kg
+2026-05-08 14:48:24.718582: KG built!
+2026-05-08 14:48:25.055718: Epoch 44/50, Train: Loss = 0.0678, recLoss = 0.0209, clLoss = 0.0468, diLoss = 0.0096, UKGCLoss = 0.0004  
+
+2026-05-08 14:48:25.133330: Diffusion Step 5/5
+2026-05-08 14:48:25.133362: Start to re-build kg
+2026-05-08 14:48:25.295277: KG built!
+2026-05-08 14:48:25.631384: Epoch 45/50, Train: Loss = 0.0680, recLoss = 0.0211, clLoss = 0.0468, diLoss = 0.0096, UKGCLoss = 0.0006  
+2026-05-08 14:48:25.748583: Test Epoch 45: Coverage@10=0.3749, Coverage@20=0.5902, Coverage@5=0.2227, HR@10=0.2143, HR@20=0.3452, HR@5=0.1310, ILD@10=0.9742, ILD@20=0.9795, ILD@5=0.9723, MRR@10=0.0810, MRR@20=0.0893, MRR@5=0.0688, NDCG@10=0.0714, NDCG@20=0.0935, NDCG@5=0.0559, Recall@10=0.0954, Recall@20=0.1686, Recall@5=0.0603, NDCG=0.0935, Recall=0.1686, || ColdStart Buckets:, NDCG@10_bucket_0=0, NDCG@10_bucket_1-5=0, NDCG@10_bucket_21+=0.0330, NDCG@10_bucket_6-20=0.3014, NDCG@20_bucket_0=0, NDCG@20_bucket_1-5=0, NDCG@20_bucket_21+=0.0556, NDCG@20_bucket_6-20=0.3210, NDCG@5_bucket_0=0, NDCG@5_bucket_1-5=0, NDCG@5_bucket_21+=0.0236, NDCG@5_bucket_6-20=0.2500, NumUsers_bucket_21+=72, NumUsers_bucket_6-20=12, Recall@10_bucket_0=0, Recall@10_bucket_1-5=0, Recall@10_bucket_21+=0.0488, Recall@10_bucket_6-20=0.3750, Recall@20_bucket_0=0, Recall@20_bucket_1-5=0, Recall@20_bucket_21+=0.1203, Recall@20_bucket_6-20=0.4583, Recall@5_bucket_0=0, Recall@5_bucket_1-5=0, Recall@5_bucket_21+=0.0286, Recall@5_bucket_6-20=0.2500
+
+2026-05-08 14:48:25.797335: Diffusion Step 5/5
+2026-05-08 14:48:25.797368: Start to re-build kg
+2026-05-08 14:48:25.959779: KG built!
+2026-05-08 14:48:26.316714: Epoch 46/50, Train: Loss = 0.0668, recLoss = 0.0206, clLoss = 0.0462, diLoss = 0.0104, UKGCLoss = 0.0007  
+
+2026-05-08 14:48:26.393498: Diffusion Step 5/5
+2026-05-08 14:48:26.393531: Start to re-build kg
+2026-05-08 14:48:26.556847: KG built!
+2026-05-08 14:48:26.893407: Epoch 47/50, Train: Loss = 0.0657, recLoss = 0.0192, clLoss = 0.0463, diLoss = 0.0099, UKGCLoss = 0.0010  
+
+2026-05-08 14:48:26.970462: Diffusion Step 5/5
+2026-05-08 14:48:26.970493: Start to re-build kg
+2026-05-08 14:48:27.133527: KG built!
+2026-05-08 14:48:27.470987: Epoch 48/50, Train: Loss = 0.0638, recLoss = 0.0189, clLoss = 0.0448, diLoss = 0.0102, UKGCLoss = 0.0017  
+
+2026-05-08 14:48:27.547692: Diffusion Step 5/5
+2026-05-08 14:48:27.547722: Start to re-build kg
+2026-05-08 14:48:27.710402: KG built!
+2026-05-08 14:48:28.047341: Epoch 49/50, Train: Loss = 0.0647, recLoss = 0.0194, clLoss = 0.0451, diLoss = 0.0091, UKGCLoss = 0.0026  
+
+======================================================================
+Best epoch : 20 , Recall@20 : 0.2144 , NDCG@20 : 0.1220
+======================================================================

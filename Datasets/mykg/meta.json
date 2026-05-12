@@ -1,0 +1,68 @@
+{
+  "n_users": 110,
+  "n_real_users": 10,
+  "n_simulated_users": 100,
+  "n_items": 1347,
+  "n_entities": 1347,
+  "n_relations_after_merge": 5,
+  "rel_name2id": {
+    "is_a": 0,
+    "applied_to": 1,
+    "characterizes": 2,
+    "affects": 3,
+    "depends_on": 4
+  },
+  "real_user_id2idx": {
+    "1": 0,
+    "5": 1,
+    "6": 2,
+    "12": 3,
+    "13": 4,
+    "15": 5,
+    "16": 6,
+    "17": 7,
+    "18": 8,
+    "19": 9
+  },
+  "real_user_roles": {
+    "builders": [
+      "1",
+      "12",
+      "13",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "reviewers": [
+      "5",
+      "6"
+    ]
+  },
+  "split": {
+    "train_size": 6008,
+    "val_size": 2438,
+    "test_size": 244,
+    "val_cutoff": "2026-02-15",
+    "test_cutoff": "2026-04-15"
+  },
+  "weights": {
+    "create": 1.0,
+    "edit": 1.0,
+    "approve": 0.0,
+    "browse_real": 1.0,
+    "browse_sim": 1.0
+  },
+  "decay_by_hops": [
+    1.0,
+    0.6,
+    0.35,
+    0.18,
+    0.08
+  ],
+  "browse_per_user_range": [
+    15,
+    80
+  ]
+}

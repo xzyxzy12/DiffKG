@@ -1,0 +1,56 @@
+root@autodl-container-44db45aec7-f5e3577a:~/autodl-tmp/recom/myDiffKG# python DataGen/convert_my_kg.py[Load] 节点 1347, 关系 1347
+[Entity] 物品/实体数 = 1347
+[Triplets] 有效三元组 1346, 跳过 {'virtual_root': 1}
+[Triplets] 关系簇映射 {'is_a': 0, 'applied_to': 1, 'characterizes': 2, 'affects': 3, 'depends_on': 4}
+[User] 真实用户 10: builders=['1', '12', '13', '15', '16', '17', '18', '19'], reviewers=['5', '6']
+[RealInter] 共 3808 条原始行为,有效兴趣信号 1601 条 (已用人造时间替换不可信的批量导入时间)
+[SimUser] 虚拟用户数 100 (idx 10~109)
+[Browse] 真实builder浏览 148, 虚拟用户浏览 7434
+[Merge] 总交互(去重前 9183,去重后 9177)
+[Split] train=6008, val=2438, gap(丢弃)=487, test=244
+[Write] Datasets/mykg/kg.txt  (rows=1346)
+[Write] Datasets/mykg/trnMat.npz  shape=(110, 1347), nnz=6008
+[Write] Datasets/mykg/valMat.npz  shape=(110, 1347), nnz=2438
+[Write] Datasets/mykg/tstMat.npz  shape=(110, 1347), nnz=244
+[Write] Datasets/mykg/meta.json
+
+============================================================
+最终数据集摘要
+============================================================
+  用户数(真实+仿真): 110 (10 + 100)
+  物品/实体数:        1347
+  KG 三元组数:        1346
+  关系类型(合并后): 5: ['is_a', 'applied_to', 'characterizes', 'affects', 'depends_on']
+  Train / Val / Test 交互数: 6008 / 2438 / 244
+  覆盖率:             训练用户 108, 测试用户 84
+root@autodl-container-44db45aec7-f5e3577a:~/autodl-tmp/recom/myDiffKG# 
+
+
+root@autodl-container-44db45aec7-f5e3577a:~/autodl-tmp/recom/myDiffKG# python DataGen/dryrun_validate.py============================================================
+DiffKG 数据契约 dry-run 校验
+============================================================
+  args.user=110, args.item=1347
+  torchBiAdj: shape=torch.Size([1457, 1457]), nnz=13473
+  kg_triplets shape=(2692, 3), args.relation_num=10, args.entity_n=1347
+  kg_edges count=2692, kg_dict heads=1347
+  kg_matrix shape=(1347, 1347)
+  diffusion_arr (kg_matrix.A) shape=(1347, 1347), sum=2692
+  ✓ args.item (1347) <= args.entity_n (1347)
+
+测试集 nnz=244, 测试用户数=84
+  每用户测试正样本数: min=1, max=35, mean=2.9, median=2
+
+如果 args.topk=20:
+  测试集每用户平均正样本数=2.9,Recall@20 上限可信
+
+关系 id 覆盖: 0 ~ 9 (含反向)
+  每个关系 id 的边数: [1182, 79, 25, 27, 33, 1182, 79, 25, 27, 33]
+
+============================================================
+✓ 所有数据契约校验通过 - 数据集可被 DiffKG 直接加载
+============================================================
+
+训练命令(在带 GPU 的机器上):
+  python Main.py --data mykg --gpu 0
+root@autodl-container-44db45aec7-f5e3577a:~/autodl-tmp/recom/myDiffKG# 
+
