@@ -24,7 +24,7 @@ from Utils.TimeLogger import log
 
 from ColdStart.profile_init import ColdStartInitializer, fuse_cold_user_embeds
 from Metrics.extended_metrics import ExtendedEvaluator, format_metrics_for_log
-
+from DataGen.load_static_profiles import load_static_profiles
 
 class Coach:
     def __init__(self, handler):
@@ -44,6 +44,13 @@ class Coach:
         # 扩展评估器(LoadData 之后才能初始化,因为依赖 handler.tstLoader)
         ks = json.loads(args.metric_ks)
         self.evaluator = ExtendedEvaluator(handler, ks=ks, use_full=args.full_metrics, topk_default=args.topk)
+        
+        self.static_profiles = load_static_profiles(args.data)
+        if self.static_profiles:
+            print(f"[Main] 已加载静态属性: {len(self.static_profiles)} 用户")
+        else:
+            print("[Main] 静态属性加载失败，冷启动将回退到行为相似度")
+
 
     def makePrint(self, name, ep, reses, save):
         ret = "Epoch %d/%d, %s: " % (ep, args.epoch, name)
@@ -64,11 +71,14 @@ class Coach:
         log("Model Prepared")
 
         # === 冷启动初始化 hook(关键集成点)===
-        if args.cold_start_mode in ("init", "full"):
-            log(f"Applying cold-start initialization (mode={args.cold_start_mode})")
-            self.cold_initializer = ColdStartInitializer(self.handler)
+        if args.cold_start_mode != 'off':
+            from ColdStart.profile_init import ColdStartInitializer
+            self.cold_initializer = ColdStartInitializer(
+                self.handler,
+                static_profiles=self.static_profiles,   # ← 唯一新增参数
+            )
             self.cold_initializer.apply_init(self.model)
-            log("Cold-start initialization done")
+            log("Cold Start Initialized (static-profile-guided)")
         # ===================================
 
         log("Model Initialized")
